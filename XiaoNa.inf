@@ -1,0 +1,68 @@
+[Version]
+Signature="$CHICAGO$"
+Class=CURSOR
+ClassGUID={A3A3BCC0-9C5D-11D0-9C1A-00C04FC29B32}
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg = Scheme.AddReg
+
+[SourceDisksNames]
+1 = "XiaoNa Cursors",,
+
+[SourceDisksFiles]
+Arrow.ani = 1,,cursors\Arrow.ani
+Help.ani = 1,,cursors\Help.ani
+AppStarting.ani = 1,,cursors\AppStarting.ani
+Wait.ani = 1,,cursors\Wait.ani
+Crosshair.ani = 1,,cursors\Crosshair.ani
+IBeam.ani = 1,,cursors\IBeam.ani
+NWPen.ani = 1,,cursors\NWPen.ani
+No.ani = 1,,cursors\No.ani
+SizeNS.ani = 1,,cursors\SizeNS.ani
+SizeWE.ani = 1,,cursors\SizeWE.ani
+SizeNWSE.ani = 1,,cursors\SizeNWSE.ani
+SizeNESW.ani = 1,,cursors\SizeNESW.ani
+SizeAll.ani = 1,,cursors\SizeAll.ani
+UpArrow.ani = 1,,cursors\UpArrow.ani
+Hand.ani = 1,,cursors\Hand.ani
+
+[DestinationDirs]
+Scheme.Cur = 10,Cursors\XiaoNa
+
+[Scheme.Cur]
+Arrow.ani
+Help.ani
+AppStarting.ani
+Wait.ani
+Crosshair.ani
+IBeam.ani
+NWPen.ani
+No.ani
+SizeNS.ani
+SizeWE.ani
+SizeNWSE.ani
+SizeNESW.ani
+SizeAll.ani
+UpArrow.ani
+Hand.ani
+
+[Scheme.AddReg]
+HKCU,"Control Panel\Cursors",,,"XiaoNa"
+HKCU,"Control Panel\Cursors","Scheme Source",0x00010001,1
+HKCU,"Control Panel\Cursors","Arrow",0x00020000,"%10%\Cursors\XiaoNa\Arrow.ani"
+HKCU,"Control Panel\Cursors","Help",0x00020000,"%10%\Cursors\XiaoNa\Help.ani"
+HKCU,"Control Panel\Cursors","AppStarting",0x00020000,"%10%\Cursors\XiaoNa\AppStarting.ani"
+HKCU,"Control Panel\Cursors","Wait",0x00020000,"%10%\Cursors\XiaoNa\Wait.ani"
+HKCU,"Control Panel\Cursors","Crosshair",0x00020000,"%10%\Cursors\XiaoNa\Crosshair.ani"
+HKCU,"Control Panel\Cursors","IBeam",0x00020000,"%10%\Cursors\XiaoNa\IBeam.ani"
+HKCU,"Control Panel\Cursors","NWPen",0x00020000,"%10%\Cursors\XiaoNa\NWPen.ani"
+HKCU,"Control Panel\Cursors","No",0x00020000,"%10%\Cursors\XiaoNa\No.ani"
+HKCU,"Control Panel\Cursors","SizeNS",0x00020000,"%10%\Cursors\XiaoNa\SizeNS.ani"
+HKCU,"Control Panel\Cursors","SizeWE",0x00020000,"%10%\Cursors\XiaoNa\SizeWE.ani"
+HKCU,"Control Panel\Cursors","SizeNWSE",0x00020000,"%10%\Cursors\XiaoNa\SizeNWSE.ani"
+HKCU,"Control Panel\Cursors","SizeNESW",0x00020000,"%10%\Cursors\XiaoNa\SizeNESW.ani"
+HKCU,"Control Panel\Cursors","SizeAll",0x00020000,"%10%\Cursors\XiaoNa\SizeAll.ani"
+HKCU,"Control Panel\Cursors","UpArrow",0x00020000,"%10%\Cursors\XiaoNa\UpArrow.ani"
+HKCU,"Control Panel\Cursors","Hand",0x00020000,"%10%\Cursors\XiaoNa\Hand.ani"
+HKCU,"Control Panel\Cursors\Schemes","XiaoNa",0x00020000,"%10%\Cursors\XiaoNa\Arrow.ani,%10%\Cursors\XiaoNa\Help.ani,%10%\Cursors\XiaoNa\AppStarting.ani,%10%\Cursors\XiaoNa\Wait.ani,%10%\Cursors\XiaoNa\Crosshair.ani,%10%\Cursors\XiaoNa\IBeam.ani,%10%\Cursors\XiaoNa\NWPen.ani,%10%\Cursors\XiaoNa\No.ani,%10%\Cursors\XiaoNa\SizeNS.ani,%10%\Cursors\XiaoNa\SizeWE.ani,%10%\Cursors\XiaoNa\SizeNWSE.ani,%10%\Cursors\XiaoNa\SizeNESW.ani,%10%\Cursors\XiaoNa\SizeAll.ani,%10%\Cursors\XiaoNa\UpArrow.ani,%10%\Cursors\XiaoNa\Hand.ani,,"
